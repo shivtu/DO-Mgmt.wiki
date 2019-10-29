@@ -1,4 +1,4 @@
-# Welcome to the DO-Mgmt wiki!
+# We are happy to see you here!
 This project is intended to provide a dev-ops tool to teams for managing development life-cycle based on Agile practices
 
 ## What is DO-Mgmt?
