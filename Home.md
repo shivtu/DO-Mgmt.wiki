@@ -31,7 +31,6 @@ Of course it is free to use that counts for one of the biggest advantages
 <li>Manage password resets</li>
 <li>Allow user self update his/her passwords</li>
 <li>Allow users self reset his/her password</li>
-
 <li><h3>Create "New Project" requests for your team</h3></li>
 <li>Create a new project request (describe the user stories here)<li>
 <li>Upload related files</li>
@@ -39,7 +38,6 @@ Of course it is free to use that counts for one of the biggest advantages
 <li>Assign the project to team members</li>
 <li>Update the project</li>
 <li>Create releases</li>
-
 <li><h3>Create Epics for your projects (Automatically gets added to your related "New Project Requested")</h3></li>
 <li>Describe the product features here (derived from your user stories in "New Project Requested")<li>
 <li>Upload related files</li>
@@ -47,7 +45,6 @@ Of course it is free to use that counts for one of the biggest advantages
 <li>Assign Epics to team members</li>
 <li>Track the status of your epics</li>
 <li>Easily find all Epics using the middle ware</li>
-
 <li><h3>Add "Sprints" to your Epics (Automatically gets added to your related Epics)</h3></li>
 <li>Prepare your weekly/monthly sprints<li>
 <li>Manage member participation within your Sprints</li>
@@ -55,7 +52,6 @@ Of course it is free to use that counts for one of the biggest advantages
 <li>Move to-do tasks to your doing tasks</li>
 <li>Move doing tasks to done state</li>
 <li>Easily find all Sprints using the middle ware</li>
-
 <li><h3>Raise "Bug Fix" requests (Automatically gets added to your current projects)</h3></li>
 <li>Raise and assign Bugs to team members<li>
 <li>Track the status of the bugs</li>
