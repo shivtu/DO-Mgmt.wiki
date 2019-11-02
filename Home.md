@@ -23,11 +23,10 @@ Of course it is free to use that counts for one of the biggest advantages
 
 ## Functionality
 <ul>
-  <li>
-    Create users
-  </li>
+  <li>Create "Users"</li>
     <ol>
       <li>Securely share the initial password</li>
+      <li>Define users' role</li>
       <li>Let user set up credentials</li>
       <li>Let user set up security questions</li>
       <li>Manage password resets</li>
@@ -36,16 +35,38 @@ Of course it is free to use that counts for one of the biggest advantages
     </ol>
   <li>Create "New Project" requests for your team</li>
     <ol>
-      <li>Create a new project request<li>
+      <li>Create a new project request (describe the user stories here)<li>
       <li>Upload related files</li>
-      <li>Upload docs</li>
+      <li>Manage release life cycles (Automatically updates product version)</li>
       <li>Assign the project to team members</li>
       <li>Update the project</li>
       <li>Create releases</li>
       <li></li>
       <li></li>
     </ol>
-  <li>Add user stories in form of "Epics"</li>
-  <li>Add "Sprints" to your Epics</li>
-  <li>Raise "Bug Fix" requests</li>
+  <li>Create Epics for your projects (Automatically gets added to your related "New Project Requested")</li>
+    <ol>
+      <li>Describe the product features here (derived from your user stories in "New Project Requested")<li>
+      <li>Upload related files</li>
+      <li>Update Epics</li>
+      <li>Assign Epics to team members</li>
+      <li>Track the status of your epics</li>
+      <li>Easily find all Epics using the middle ware</li>
+    </ol>
+  <li>Add "Sprints" to your Epics (Automatically gets added to your related Epics)</li>
+     <ol>
+      <li>Prepare your weekly/monthly sprints<li>
+      <li>Manage member participation within your Sprints</li>
+      <li>Add to-do tasks to your Sprints</li>
+      <li>Move to-do tasks to your doing tasks</li>
+      <li>Move doing tasks to done state</li>
+      <li>Easily find all Sprints using the middle ware</li>
+    </ol>
+  <li>Raise "Bug Fix" requests (Automatically gets added to your current projects)</li>
+    <ol>
+      <li>Raise and assign Bugs to team members<li>
+      <li>Track the status of the bugs</li>
+      <li>Categorize bugs using labels</li>
+      <li>Easily find Bugs using the middle ware</li>
+    </ol>
 </ul>
