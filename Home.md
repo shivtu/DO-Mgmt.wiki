@@ -23,8 +23,8 @@ Of course it is free to use that counts for one of the biggest advantages
 
 ## Functionality
 <ul>
-  <li>Create "Users"</li>
-    <ol>
+  <li><h3>Create "Users"</h3></li>
+    
       <li>Securely share the initial password</li>
       <li>Define users' role</li>
       <li>Let user set up credentials</li>
@@ -32,7 +32,7 @@ Of course it is free to use that counts for one of the biggest advantages
       <li>Manage password resets</li>
       <li>Allow user self update his/her passwords</li>
       <li>Allow users self reset his/her password</li>
-    </ol>
+    
   <li>Create "New Project" requests for your team</li>
     <ol>
       <li>Create a new project request (describe the user stories here)<li>
