@@ -1,6 +1,6 @@
 # We are happy to see you here!
 This project is intended to provide a dev-ops tool to teams for managing development life-cycle based on Agile practices
-## Bird's eye view
+## Continuous Delivery
 
 <img src="https://github.com/shivtu/DO-Mgmt/blob/master/assets/DO-Mgmt%203.png"/>
 
