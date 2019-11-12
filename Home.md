@@ -2,7 +2,7 @@
 This project is intended to provide a dev-ops tool to teams for managing development life-cycle based on Agile practices
 ## Bird's eye view
 
-<img src="https://github.com/shivtu/DO-Mgmt/blob/master/assets/DO-Mgmt.png"/>
+<img src="https://github.com/shivtu/DO-Mgmt/blob/master/assets/DO-Mgmt%203.png"/>
 
 ## What is DO-Mgmt?
 DO-Mgmt is an open source dev-ops tools based on agile/scrum practices to manage development life-cycle and bug tracking with a built in native token based authentication system.
